@@ -7,7 +7,7 @@
     "eslint-config-google": "^0.14.0",
     "eslint-plugin-prettier": "^4.2.1",
     "prettier": "^2.7.1",
-    "wrangler": "2.0.14"
+    "wrangler": "4.92.0"
   },
   "private": true,
   "scripts": {
